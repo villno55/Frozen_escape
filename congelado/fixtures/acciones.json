@@ -1,0 +1,26 @@
+[
+  {
+    "model": "congelado.accion",
+    "fields": {
+      "nombre": "Buscar comida",
+      "impacto_temp": -2,
+      "impacto_ener": 5
+    }
+  },
+  {
+    "model": "congelado.accion",
+    "fields": {
+      "nombre": "Encender fuego",
+      "impacto_temp": 10,
+      "impacto_ener": -5
+    }
+  },
+  {
+    "model": "congelado.accion",
+    "fields": {
+      "nombre": "Dormir",
+      "impacto_temp": -5,
+      "impacto_ener": 10
+    }
+  }
+]
